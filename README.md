@@ -27,6 +27,29 @@ No dia a dia:
 - Faço commits pequenos e code review.
 - Cuido de performance de queries e jobs: processamento em lotes, timeouts e índices.
 
+## IA no meu fluxo
+
+Uso o **Claude Code** todo dia, no terminal e no app desktop, rodando direto nos repositórios. Montei o ambiente para ele seguir as regras de cada projeto e para nada sair sem a minha revisão.
+
+**Como está montado**
+
+- `CLAUDE.md` global e um por repositório, com regras de branch, commit, testes e estilo.
+- Memória do agente, procedimentos e uma base de conhecimento por área do sistema ficam no **Obsidian**. O agente lê o procedimento antes de executar a tarefa e atualiza a base ao fim de cada investigação.
+- Plugins de TDD, debugging, code review, segurança, Ruby LSP e documentação de bibliotecas (context7).
+- Subagentes para buscas amplas no código e statusline própria (modelo, branch, custo, linhas alteradas).
+- Skills que eu escrevi: triagem diária dos erros de produção cruzando cada erro com o código e as tarefas abertas, abertura de tarefa de análise a partir de um erro novo e rotina semanal de acompanhamento da sprint.
+
+**Onde mais uso**
+
+Implementar tarefas no padrão do repositório, scripts de diagnóstico e análise de dados, investigação de bugs, specs que falham sem a correção, resumos para PO e suporte, triagem de erros de produção, roteiros de validação para QA e code review.
+
+**O que não delego**
+
+- O diagnóstico é validado antes de qualquer mudança. Hipótese fica marcada como ponto em aberto.
+- Toda correção vem com teste e a suíte inteira roda antes da entrega.
+- Commits: a IA monta, eu reviso e commito.
+- Staging e produção: a IA não acessa nem para leitura. Ela entrega o script (somente leitura, com timeout e limite de memória) e eu rodo.
+
 ## Stack
 
 <p>
